@@ -18,8 +18,13 @@ Recorded: 2026-11-25
 - uv: 0.13.6
 - PyTorch: 2.10.0+cu128
 - CUDA wheel: cu128; `torch.version.cuda` reports 12.8
-- Transformers, TRL, PEFT, Unsloth, bitsandbytes: declared in the optional `train` extra; install only for Phase 4
-- llama.cpp commit: pending; record the exact commit when built in Phase 7
+- Transformers: 5.17.0
+- TRL: 1.15.0
+- PEFT: 0.22.0
+- Unsloth: 2026.11.12
+- bitsandbytes: 0.50.2
+- Outlines: 1.3.3
+- llama.cpp: prebuilt b13171 (Vulkan), commit 88405c1a; convert script from the same tag
 
 Verified with `make gpu-check`: CUDA available, RTX 3050 Laptop GPU, 3.68 GiB reported by PyTorch.
 
@@ -33,4 +38,7 @@ Verified with `make gpu-check`: CUDA available, RTX 3050 Laptop GPU, 3.68 GiB re
 - Maximum sequence length: 768–1,024
 - Teacher for future regeneration: Gemini free tier, default `gemini-3.5-flash-lite`
 - Current dataset generator: deterministic offline templates, seed 42
+- Frontier baseline: `meta/muse-ember-1.1:free` via OpenRouter (complete runs); discarded partial paid Gemini attempt used $0.11213325 credits
+- Training run: `adapters/sft-v1`, 2 epochs, lr 2e-4, LoRA r16/alpha32, max_seq 1024, batch 1 x accum 16, seed 42, train loss 0.04104
+- Demo variant frozen from validation: GGUF Q5_K_M
 - Locked test SHA-256: `40747aac7f3bde20e29bebdfea463e8f0a2d337e752d005c63a7e15c9286afc4`

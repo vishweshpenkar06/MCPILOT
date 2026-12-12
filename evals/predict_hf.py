@@ -4,7 +4,7 @@ import argparse
 import time
 from pathlib import Path
 
-from mcpilot.io import load_records, write_predictions
+from mcpilot.io import load_predictions, load_records, write_predictions
 from mcpilot.prompts import render_messages
 from mcpilot.schema import ToolCall
 
@@ -26,6 +26,7 @@ def main() -> None:
     parser.add_argument("--adapter", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--resume", action="store_true", help="Skip IDs already present in --out.")
     parser.add_argument("--load-4bit", action="store_true")
     parser.add_argument(
         "--constrain", action="store_true", help="Use Outlines JSON-schema constrained decoding."
@@ -71,7 +72,16 @@ def main() -> None:
         outline_model = outlines.from_transformers(model, tokenizer)
 
     rows = []
+    done: set[str] = set()
+    if args.resume and args.out.exists():
+        done = set(load_predictions(args.out))
+        rows = [
+            {"id": record_id, "raw": raw, "model": args.model, "split": args.split}
+            for record_id, raw in load_predictions(args.out).items()
+        ]
     for record in records:
+        if record.id in done:
+            continue
         messages = render_messages(record.query, record.tools)
         started = time.perf_counter()
         if outline_model is not None:
@@ -110,7 +120,7 @@ def main() -> None:
                 "split": args.split,
             }
         )
-    write_predictions(args.out, rows)
+        write_predictions(args.out, rows)
     print(f"Wrote {len(rows)} predictions to {args.out}")
 
 

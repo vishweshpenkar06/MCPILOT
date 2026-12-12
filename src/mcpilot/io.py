@@ -25,8 +25,13 @@ def load_predictions(path: str | Path) -> dict[str, str]:
         item = json.loads(line)
         if not isinstance(item, dict) or "id" not in item:
             raise ValueError(f"{path}:{line_number}: prediction must be an object with id")
-        raw = (
-            item.get("raw") or item.get("prediction") or item.get("output") or item.get("response")
+        raw = next(
+            (
+                item[key]
+                for key in ("raw", "prediction", "output", "response")
+                if isinstance(item.get(key), str)
+            ),
+            None,
         )
         if not isinstance(raw, str):
             raise ValueError(f"{path}:{line_number}: prediction raw output must be a string")

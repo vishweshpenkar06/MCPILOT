@@ -8,13 +8,20 @@ The dataset work is mostly mechanical: schema validation, deterministic mock exe
 
 The remaining engineering question is the usual serving tradeoff: how much quality survives 4-bit quantization on a 4 GB laptop GPU, and what latency does that buy compared with an API model? MCPilot is organized to answer that question from saved predictions, not vibes.
 
-## Measured harness checks
+## Measured results
 
-These are dummy-predictor checks proving the harness runs end to end; they are not model-quality results:
+Locked test (n=500), RTX 3050 unless noted:
 
-| Run | n | Tool accuracy | Exact call |
-|---|---:|---:|---:|
-| dummy-seed | 50 | 0.1600 | 0.1600 |
-| dummy-validation | 500 | 0.2000 | 0.2000 |
+| Model | Tool accuracy | Exact call |
+|---|---:|---:|
+| Base Qwen2.5-1.5B | 0.046 | 0.044 |
+| Base + Outlines | 0.236 | 0.200 |
+| Free frontier (OpenRouter) | 0.758 | 0.734 |
+| QLoRA adapter | 1.000 | 0.970 |
+| Merged FP16 | 1.000 | 0.964 |
+| GGUF Q5_K_M | 1.000 | 0.964 |
+| GGUF Q4_K_M | 0.998 | 0.950 |
 
-Model, quantization, and latency conclusions belong here only after the corresponding prediction files and reports are generated.
+Error analysis on validation found only five exact-call failures for the SFT model, all right-tool/wrong-optional-argument cases (mostly unmentioned event end times), so no second training iteration was justified.
+
+The honest caveat: this is templated synthetic data. The generation pipeline, dedupe, decontamination, and hash lock are the reusable engineering; the near-perfect scores are not evidence of real-world MCP performance.

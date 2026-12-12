@@ -28,7 +28,6 @@ def main() -> None:
     try:
         import torch
         from datasets import Dataset
-        from peft import LoraConfig
         from transformers import BitsAndBytesConfig
         from trl import SFTConfig, SFTTrainer
         from unsloth import FastLanguageModel
@@ -114,22 +113,6 @@ def main() -> None:
         args=config,
         train_dataset=dataset,
         processing_class=tokenizer,
-        peft_config=LoraConfig(
-            r=args.lora_rank,
-            lora_alpha=args.lora_alpha,
-            lora_dropout=0.05,
-            bias="none",
-            task_type="CAUSAL_LM",
-            target_modules=[
-                "q_proj",
-                "k_proj",
-                "v_proj",
-                "o_proj",
-                "gate_proj",
-                "up_proj",
-                "down_proj",
-            ],
-        ),
     )
     print(rows[0]["prompt"][:1000])
     print(rows[0]["completion"])

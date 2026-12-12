@@ -11,16 +11,15 @@ These notes are prompts for stories backed by artifacts in the repository. Repla
 
 ## 2. A failure fixed
 
-- Pick the top confusion pair from validation predictions.
-- Name the missing training pattern: confusable tools, argument extraction, relative dates, or abstention balance.
-- Show the slice before/after and whether the bootstrap CI excludes zero.
-- Artifacts: error-analysis notes, validation reports, `RESULTS.md`.
+- Validation error analysis found only 5 exact-call failures, all right-tool/wrong-optional-argument cases (unmentioned event end times and attendees).
+- No SFT v2 was trained because the remaining errors were label noise from optional arguments not present in the query, not a learnable routing failure.
+- Artifacts: `docs/error_analysis.md`, `evals/results/sft-v1-validation.json`.
 
 ## 3. A measured tradeoff
 
-- Compare merged precision, Q5_K_M, and Q4_K_M on validation.
-- State measured quality loss, file size, RTX 3050 latency, and why the shipped variant was chosen.
-- Artifacts: `scripts/quantize.sh`, `scripts/benchmark.py`, final evaluation reports.
+- Locked test: merged FP16 exact 0.964; Q5_K_M exact 0.964 (0.0-point change, 1.1G); Q4_K_M exact 0.950 (-1.4 points, 941M).
+- Validation froze Q5 as the demo variant (exact 0.988 vs Q4 0.978).
+- Prediction-file p95 latency on RTX 3050: Q5 0.631s, Q4 0.711s, merged FP16 1.188s.
 
 ## Likely questions
 

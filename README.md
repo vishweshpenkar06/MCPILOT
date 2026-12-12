@@ -4,16 +4,19 @@ A fine-tuned small language model for single-turn MCP tool routing, with a locke
 
 Given a user request and 12 candidate tools, MCPilot returns one strict JSON tool call or abstains. The project is fully local: QLoRA training on an RTX 3050 4 GB, GGUF Q4/Q5 export, and a local FastAPI + llama.cpp demo. The full specification is in [MCPILOT_BUILD_PLAN.md](MCPILOT_BUILD_PLAN.md).
 
-## Current measured status
+## Headline results (locked test, n=500)
 
-Repository, harness, dataset, training, export, benchmark, and demo code are implemented. The only saved model-quality numbers so far are dummy-predictor harness checks:
-
-| Run | n | Tool accuracy | Exact call | Contract valid |
+| Model | Tool accuracy | Exact call | Contract valid | p95 latency |
 |---|---:|---:|---:|---:|
-| dummy-seed | 50 | 0.1600 | 0.1600 | 1.0000 |
-| dummy-validation | 500 | 0.2000 | 0.2000 | 1.0000 |
+| Base Qwen2.5-1.5B, 4-bit | 0.046 | 0.044 | 0.046 | 1.587s |
+| Base + Outlines constraints | 0.236 | 0.200 | 0.274 | 5.254s |
+| Free frontier (`meta/muse-ember-1.1:free`) | 0.758 | 0.734 | 0.758 | 4.731s |
+| SFT adapter (QLoRA) | 1.000 | 0.970 | 1.000 | 2.498s |
+| Merged FP16 | 1.000 | 0.964 | 1.000 | 1.188s |
+| GGUF Q5_K_M (demo variant) | 1.000 | 0.964 | 1.000 | 0.631s |
+| GGUF Q4_K_M | 0.998 | 0.950 | 0.998 | 0.711s |
 
-Do not replace these with fine-tuning, quantization, frontier-API, or latency claims until the corresponding prediction files and reports exist.
+Local latencies are per-record prediction-file latencies on the RTX 3050 at concurrency 1. Full validation/test tables and CIs are in `RESULTS.md` and `evals/results/`.
 
 ## Dataset
 
@@ -82,6 +85,7 @@ Open http://127.0.0.1:8000. The demo validates input, rate-limits requests, and 
 ## Limitations
 
 - Current dataset records are deterministic template-generated synthetic examples, not Gemini-generated records.
-- Human review of 100 training examples and all 500 test examples is still required before a publication-grade release claim.
-- No fine-tuned accuracy, quantization-loss, frontier-gap, or latency number is claimed until measured reports exist.
+- Human review of 100 training examples and all 500 test examples is still required before a publication-grade release claim; schema/mock validation is complete.
+- The frontier baseline is a free OpenRouter model (`meta/muse-ember-1.1:free`), not a paid Gemini run; a partial paid Gemini attempt exhausted $0.11 of credits and was discarded.
+- Results are on templated synthetic data and should not be read as real-world MCP performance.
 - Single-turn routing only; no real MCP execution, multi-turn state, auth, database, or telemetry.
