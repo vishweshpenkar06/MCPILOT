@@ -1,5 +1,7 @@
 # MCPilot model card
 
+Hugging Face: https://huggingface.co/VIshwesh2006/mcpilot-qwen2.5-1.5b-qlora
+
 ## Intended model
 
 Fine-tune `Qwen/Qwen2.5-1.5B-Instruct` with local QLoRA for single-turn MCP tool routing over 12 candidate tools. Fallback base model: `Qwen/Qwen2.5-0.5B-Instruct` if the 1.5B model cannot complete the local smoke run.

@@ -26,6 +26,11 @@ Local latencies are per-record prediction-file latencies on the RTX 3050 at conc
 - Locked test SHA-256: `40747aac7f3bde20e29bebdfea463e8f0a2d337e752d005c63a7e15c9286afc4`.
 - Data card: [data/processed/data_card.md](data/processed/data_card.md).
 
+## Artifacts
+
+- Model: https://huggingface.co/VIshwesh2006/mcpilot-qwen2.5-1.5b-qlora (adapter, merged FP16, GGUF Q4_K_M/Q5_K_M)
+- Dataset: https://huggingface.co/datasets/VIshwesh2006/mcpilot-dataset
+
 ## Quick checks
 
 ```bash

@@ -42,3 +42,5 @@ Verified with `make gpu-check`: CUDA available, RTX 3050 Laptop GPU, 3.68 GiB re
 - Training run: `adapters/sft-v1`, 2 epochs, lr 2e-4, LoRA r16/alpha32, max_seq 1024, batch 1 x accum 16, seed 42, train loss 0.04104
 - Demo variant frozen from validation: GGUF Q5_K_M
 - Locked test SHA-256: `40747aac7f3bde20e29bebdfea463e8f0a2d337e752d005c63a7e15c9286afc4`
+- Hugging Face model: `VIshwesh2006/mcpilot-qwen2.5-1.5b-qlora`
+- Hugging Face dataset: `VIshwesh2006/mcpilot-dataset`

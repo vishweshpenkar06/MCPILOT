@@ -1,5 +1,7 @@
 # MCPilot dataset card
 
+Hugging Face: https://huggingface.co/datasets/VIshwesh2006/mcpilot-dataset
+
 ## Summary
 
 MCPilot uses synthetic single-turn tool-routing records. Each record contains a user request, exactly 12 candidate MCP-style tools, and one gold JSON tool call or an abstention.
