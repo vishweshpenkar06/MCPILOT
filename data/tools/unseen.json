@@ -1,0 +1,197 @@
+[
+  {
+    "description": "Translate text into a target language.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "target_language": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "target_language"
+      ],
+      "type": "object"
+    },
+    "name": "translate_text"
+  },
+  {
+    "description": "Summarize a PDF file.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "file_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "file_id"
+      ],
+      "type": "object"
+    },
+    "name": "summarize_pdf"
+  },
+  {
+    "description": "Create a poll with options.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "options": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "question": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "question",
+        "options"
+      ],
+      "type": "object"
+    },
+    "name": "create_poll"
+  },
+  {
+    "description": "Book a flight between cities.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "type": "string"
+        },
+        "destination": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "origin",
+        "destination",
+        "date"
+      ],
+      "type": "object"
+    },
+    "name": "book_flight"
+  },
+  {
+    "description": "Schedule a parcel shipment.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "address": {
+          "type": "string"
+        },
+        "tracking_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "tracking_id",
+        "address"
+      ],
+      "type": "object"
+    },
+    "name": "ship_parcel"
+  },
+  {
+    "description": "Rotate a named secret.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "secret_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "secret_name"
+      ],
+      "type": "object"
+    },
+    "name": "rotate_secret"
+  },
+  {
+    "description": "Provision a database in a region.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "region"
+      ],
+      "type": "object"
+    },
+    "name": "provision_database"
+  },
+  {
+    "description": "Schedule a social media post.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "channel": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "time": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "channel",
+        "content",
+        "time"
+      ],
+      "type": "object"
+    },
+    "name": "schedule_post"
+  },
+  {
+    "description": "Transcribe an audio file.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "file_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "file_id"
+      ],
+      "type": "object"
+    },
+    "name": "transcribe_audio"
+  },
+  {
+    "description": "Run a background check for a candidate.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "candidate_id"
+      ],
+      "type": "object"
+    },
+    "name": "run_background_check"
+  }
+]

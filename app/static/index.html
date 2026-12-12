@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MCPilot local demo</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0; background: #f7f7f2; color: #171717; }
+      main { max-width: 880px; margin: 0 auto; padding: 40px 20px 64px; }
+      h1 { font-size: 40px; line-height: 1.05; margin: 0 0 12px; letter-spacing: -0.02em; }
+      p { font-size: 18px; line-height: 1.5; max-width: 62ch; }
+      label { display: block; font-weight: 650; margin: 24px 0 8px; }
+      textarea, select { width: 100%; box-sizing: border-box; font: inherit; padding: 12px; border: 1px solid #555; border-radius: 0; background: white; }
+      textarea { min-height: 110px; }
+      button { margin-top: 16px; font: inherit; font-weight: 700; padding: 12px 20px; border: 0; border-radius: 999px; background: #171717; color: white; cursor: pointer; }
+      button:disabled { opacity: 0.55; cursor: wait; }
+      pre { white-space: pre-wrap; word-break: break-word; background: #171717; color: #f7f7f2; padding: 16px; min-height: 120px; }
+      .meta { font-size: 14px; color: #444; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>MCPilot local demo</h1>
+      <p>Route one request to a small set of tools. This page calls the local llama.cpp server through the FastAPI proxy; no tool is executed.</p>
+      <label for="toolset">Tool set</label>
+      <select id="toolset">
+        <option value="repo">Repository tools</option>
+        <option value="mixed">Mixed tools</option>
+      </select>
+      <label for="query">Request</label>
+      <textarea id="query">Find the docs about rate limiting in acme/api, top 3 results.</textarea>
+      <button id="run" type="button">Route request</button>
+      <p class="meta" id="status">Local RTX 3050 demo. Start llama-server first.</p>
+      <pre id="output" aria-live="polite">Prediction JSON will appear here.</pre>
+    </main>
+    <script>
+      const repoTools = [
+        {name:"search_docs",description:"Search repository documentation and return matching passages.",inputSchema:{type:"object",properties:{query:{type:"string"},repo:{type:"string"},limit:{type:"integer",minimum:1,maximum:20,default:5}},required:["query","repo"],additionalProperties:false}},
+        {name:"read_file",description:"Read a text file from a repository.",inputSchema:{type:"object",properties:{repo:{type:"string"},path:{type:"string"}},required:["repo","path"],additionalProperties:false}},
+        {name:"list_issues",description:"List issues in a repository.",inputSchema:{type:"object",properties:{repo:{type:"string"},label:{type:"string"},limit:{type:"integer",minimum:1,maximum:50,default:10}},required:["repo"],additionalProperties:false}},
+        {name:"create_issue",description:"Create a new issue in a repository.",inputSchema:{type:"object",properties:{repo:{type:"string"},title:{type:"string"},body:{type:"string"}},required:["repo","title"],additionalProperties:false}},
+        {name:"list_pull_requests",description:"List pull requests in a repository.",inputSchema:{type:"object",properties:{repo:{type:"string"},state:{type:"string",enum:["open","closed","all"]},limit:{type:"integer",minimum:1,maximum:50,default:10}},required:["repo"],additionalProperties:false}},
+        {name:"add_comment",description:"Add a comment to an issue.",inputSchema:{type:"object",properties:{repo:{type:"string"},issue_number:{type:"integer"},body:{type:"string"}},required:["repo","issue_number","body"],additionalProperties:false}}
+      ];
+      const mixedTools = repoTools.concat([
+        {name:"current_weather",description:"Get current weather for a city.",inputSchema:{type:"object",properties:{city:{type:"string"}},required:["city"],additionalProperties:false}},
+        {name:"create_event",description:"Create a calendar event.",inputSchema:{type:"object",properties:{title:{type:"string"},start:{type:"string"},end:{type:"string"}},required:["title","start","end"],additionalProperties:false}}
+      ]);
+      const button = document.getElementById("run");
+      const output = document.getElementById("output");
+      const status = document.getElementById("status");
+      button.addEventListener("click", async () => {
+        const tools = document.getElementById("toolset").value === "mixed" ? mixedTools : repoTools;
+        const query = document.getElementById("query").value;
+        button.disabled = true;
+        status.textContent = "Routing locally...";
+        try {
+          const response = await fetch("/predict", {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query,tools})});
+          const data = await response.json();
+          output.textContent = JSON.stringify(data.prediction || data, null, 2);
+          status.textContent = data.latency_ms ? `${Math.round(data.latency_ms)} ms · ${data.model}` : "Completed.";
+        } catch (error) {
+          output.textContent = "Request failed. Check that llama-server and the FastAPI proxy are running.";
+          status.textContent = String(error);
+        } finally {
+          button.disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>

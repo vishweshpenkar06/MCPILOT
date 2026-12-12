@@ -1,0 +1,17 @@
+.venv/
+.venv-*/
+.serena/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+data/raw/
+wandb/
+*.gguf
+*.safetensors
+merged/
+adapters/
+.ipynb_checkpoints/

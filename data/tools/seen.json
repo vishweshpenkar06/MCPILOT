@@ -1,0 +1,1045 @@
+[
+  {
+    "description": "Search repository documentation and return matching passages.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "limit": {
+          "default": 5,
+          "maximum": 20,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "query": {
+          "type": "string"
+        },
+        "repo": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "query",
+        "repo"
+      ],
+      "type": "object"
+    },
+    "name": "search_docs"
+  },
+  {
+    "description": "Read a text file from a repository.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "repo": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo",
+        "path"
+      ],
+      "type": "object"
+    },
+    "name": "read_file"
+  },
+  {
+    "description": "List issues in a repository, optionally filtered by label.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "limit": {
+          "default": 10,
+          "maximum": 50,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "repo": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo"
+      ],
+      "type": "object"
+    },
+    "name": "list_issues"
+  },
+  {
+    "description": "Get details for one repository issue.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "issue_number": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "repo": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo",
+        "issue_number"
+      ],
+      "type": "object"
+    },
+    "name": "get_issue"
+  },
+  {
+    "description": "Create a new issue in a repository.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "repo": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo",
+        "title"
+      ],
+      "type": "object"
+    },
+    "name": "create_issue"
+  },
+  {
+    "description": "Close a repository issue.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "issue_number": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "repo": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo",
+        "issue_number"
+      ],
+      "type": "object"
+    },
+    "name": "close_issue"
+  },
+  {
+    "description": "List pull requests in a repository.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "limit": {
+          "default": 10,
+          "maximum": 50,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "repo": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "open",
+            "closed",
+            "all"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo"
+      ],
+      "type": "object"
+    },
+    "name": "list_pull_requests"
+  },
+  {
+    "description": "Get details for one pull request.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "number": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "repo": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo",
+        "number"
+      ],
+      "type": "object"
+    },
+    "name": "get_pull_request"
+  },
+  {
+    "description": "Open a pull request from one branch into another.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "type": "string"
+        },
+        "head": {
+          "type": "string"
+        },
+        "repo": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo",
+        "title",
+        "head",
+        "base"
+      ],
+      "type": "object"
+    },
+    "name": "open_pull_request"
+  },
+  {
+    "description": "Add a comment to an issue or pull request.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "issue_number": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "repo": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo",
+        "issue_number",
+        "body"
+      ],
+      "type": "object"
+    },
+    "name": "add_comment"
+  },
+  {
+    "description": "List calendar events in a time range.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "calendar_id": {
+          "type": "string"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "calendar_id"
+      ],
+      "type": "object"
+    },
+    "name": "list_events"
+  },
+  {
+    "description": "Create a calendar event with attendees.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "attendees": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "end": {
+          "type": "string"
+        },
+        "start": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "start",
+        "end"
+      ],
+      "type": "object"
+    },
+    "name": "create_event"
+  },
+  {
+    "description": "Cancel a calendar event.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "event_id"
+      ],
+      "type": "object"
+    },
+    "name": "cancel_event"
+  },
+  {
+    "description": "Find the next free calendar slot.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "calendar_id": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "minutes": {
+          "default": 30,
+          "maximum": 480,
+          "minimum": 5,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "calendar_id",
+        "date"
+      ],
+      "type": "object"
+    },
+    "name": "find_free_slot"
+  },
+  {
+    "description": "Draft an email without sending it.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "to",
+        "subject",
+        "body"
+      ],
+      "type": "object"
+    },
+    "name": "draft_email"
+  },
+  {
+    "description": "Send an email to one recipient.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "to",
+        "subject",
+        "body"
+      ],
+      "type": "object"
+    },
+    "name": "send_email"
+  },
+  {
+    "description": "Search contacts by name or company.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "type": "object"
+    },
+    "name": "search_contacts"
+  },
+  {
+    "description": "Get details for one contact.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "contact_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "contact_id"
+      ],
+      "type": "object"
+    },
+    "name": "get_contact"
+  },
+  {
+    "description": "Get current weather for a city.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "city": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "city"
+      ],
+      "type": "object"
+    },
+    "name": "current_weather"
+  },
+  {
+    "description": "Get a weather forecast for a city.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "city": {
+          "type": "string"
+        },
+        "days": {
+          "default": 3,
+          "maximum": 14,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "city"
+      ],
+      "type": "object"
+    },
+    "name": "forecast_weather"
+  },
+  {
+    "description": "Get current air quality for a city.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "city": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "city"
+      ],
+      "type": "object"
+    },
+    "name": "air_quality"
+  },
+  {
+    "description": "Convert a place name to geographic coordinates.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "place": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "place"
+      ],
+      "type": "object"
+    },
+    "name": "geocode"
+  },
+  {
+    "description": "Get directions between two places.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "destination": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "driving",
+            "transit",
+            "walking",
+            "cycling"
+          ],
+          "type": "string"
+        },
+        "origin": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "origin",
+        "destination"
+      ],
+      "type": "object"
+    },
+    "name": "route"
+  },
+  {
+    "description": "Estimate travel time between two places.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "destination": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "origin",
+        "destination"
+      ],
+      "type": "object"
+    },
+    "name": "travel_time"
+  },
+  {
+    "description": "Search for places near a city.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "city": {
+          "type": "string"
+        },
+        "query": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "query",
+        "city"
+      ],
+      "type": "object"
+    },
+    "name": "search_places"
+  },
+  {
+    "description": "Run a read-only analytics query.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "filters": {
+          "type": "string"
+        },
+        "metrics": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "table": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "table",
+        "metrics"
+      ],
+      "type": "object"
+    },
+    "name": "run_query"
+  },
+  {
+    "description": "List tables in a database.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "database": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "database"
+      ],
+      "type": "object"
+    },
+    "name": "list_tables"
+  },
+  {
+    "description": "Describe the columns of a table.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "table": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "table"
+      ],
+      "type": "object"
+    },
+    "name": "describe_table"
+  },
+  {
+    "description": "Aggregate a metric by a dimension.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "group_by": {
+          "type": "string"
+        },
+        "metric": {
+          "type": "string"
+        },
+        "table": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "table",
+        "metric"
+      ],
+      "type": "object"
+    },
+    "name": "aggregate_metric"
+  },
+  {
+    "description": "Compare a metric between two periods.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "type": "string"
+        },
+        "metric": {
+          "type": "string"
+        },
+        "start": {
+          "type": "string"
+        },
+        "table": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "table",
+        "metric",
+        "start",
+        "end"
+      ],
+      "type": "object"
+    },
+    "name": "compare_periods"
+  },
+  {
+    "description": "Filter rows by a metric threshold.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "metric": {
+          "type": "string"
+        },
+        "table": {
+          "type": "string"
+        },
+        "value": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "table",
+        "metric",
+        "value"
+      ],
+      "type": "object"
+    },
+    "name": "filter_metric"
+  },
+  {
+    "description": "Export table data as a file.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "enum": [
+            "csv",
+            "json"
+          ],
+          "type": "string"
+        },
+        "limit": {
+          "default": 100,
+          "maximum": 10000,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "table": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "table"
+      ],
+      "type": "object"
+    },
+    "name": "export_csv"
+  },
+  {
+    "description": "Check the status of a restaurant table.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "table_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "table_id"
+      ],
+      "type": "object"
+    },
+    "name": "table_status"
+  },
+  {
+    "description": "Create a restaurant reservation.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "type": "string"
+        },
+        "party_size": {
+          "maximum": 20,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "restaurant_id": {
+          "type": "string"
+        },
+        "time": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "restaurant_id",
+        "date",
+        "time",
+        "party_size"
+      ],
+      "type": "object"
+    },
+    "name": "create_reservation"
+  },
+  {
+    "description": "Cancel a restaurant reservation.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "reservation_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "reservation_id"
+      ],
+      "type": "object"
+    },
+    "name": "cancel_reservation"
+  },
+  {
+    "description": "Take a food order for a table.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "table_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "table_id",
+        "items"
+      ],
+      "type": "object"
+    },
+    "name": "take_order"
+  },
+  {
+    "description": "Split a bill across people.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "order_id": {
+          "type": "string"
+        },
+        "people": {
+          "maximum": 20,
+          "minimum": 2,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "order_id",
+        "people"
+      ],
+      "type": "object"
+    },
+    "name": "split_bill"
+  },
+  {
+    "description": "Mark a menu item unavailable.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "item_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "item_id"
+      ],
+      "type": "object"
+    },
+    "name": "mark_item_unavailable"
+  },
+  {
+    "description": "Update a menu item price.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "item_id": {
+          "type": "string"
+        },
+        "price": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "item_id",
+        "price"
+      ],
+      "type": "object"
+    },
+    "name": "update_menu"
+  },
+  {
+    "description": "Close a restaurant shift.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "shift_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "shift_id"
+      ],
+      "type": "object"
+    },
+    "name": "close_shift"
+  },
+  {
+    "description": "Create an invoice for a customer.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "type": "number"
+        },
+        "currency": {
+          "enum": [
+            "USD",
+            "EUR",
+            "INR",
+            "GBP"
+          ],
+          "type": "string"
+        },
+        "customer_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "customer_id",
+        "amount",
+        "currency"
+      ],
+      "type": "object"
+    },
+    "name": "create_invoice"
+  },
+  {
+    "description": "Refund a payment.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "type": "number"
+        },
+        "payment_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "payment_id"
+      ],
+      "type": "object"
+    },
+    "name": "refund"
+  },
+  {
+    "description": "Check the status of a payment.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "payment_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "payment_id"
+      ],
+      "type": "object"
+    },
+    "name": "payment_status"
+  },
+  {
+    "description": "Upload a file by name and content type.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "content_type": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "content_type"
+      ],
+      "type": "object"
+    },
+    "name": "upload_file"
+  },
+  {
+    "description": "List files in a folder.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "folder": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "folder"
+      ],
+      "type": "object"
+    },
+    "name": "list_files"
+  },
+  {
+    "description": "Delete a file.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "file_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "file_id"
+      ],
+      "type": "object"
+    },
+    "name": "delete_file"
+  },
+  {
+    "description": "Archive a file.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "file_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "file_id"
+      ],
+      "type": "object"
+    },
+    "name": "archive_file"
+  },
+  {
+    "description": "Convert an amount between currencies.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "type": "number"
+        },
+        "from_currency": {
+          "enum": [
+            "USD",
+            "EUR",
+            "INR",
+            "GBP"
+          ],
+          "type": "string"
+        },
+        "to_currency": {
+          "enum": [
+            "USD",
+            "EUR",
+            "INR",
+            "GBP"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "amount",
+        "from_currency",
+        "to_currency"
+      ],
+      "type": "object"
+    },
+    "name": "convert_currency"
+  }
+]

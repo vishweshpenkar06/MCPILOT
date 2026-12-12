@@ -1,0 +1,1186 @@
+{
+  "metadata": {
+    "dataset_path": "evals/testset.v0.jsonl",
+    "dataset_sha256": "515f06a09bb3193467747ec4147073f6da65b82dd9aa5b7570fe5462732469ce",
+    "dummy": true,
+    "generated_at": "2026-12-12T13:53:00.667735+00:00",
+    "package_version": "0.1.0",
+    "prediction_sha256": "933b8d4cfc25fe55e2f8ccc26d5bb984e5eccb6e58abe19a16e7d3882a4adbe3",
+    "seed": 42,
+    "split": "seed"
+  },
+  "overall": {
+    "abstention_recall": 1.0,
+    "argument_micro_f1": 0.14953271028037382,
+    "composite_score": 0.24190654205607479,
+    "contract_valid_rate": 1.0,
+    "exact_call_match": 0.16,
+    "exact_call_match_ci95": [
+      0.06,
+      0.28
+    ],
+    "execution_success_rate": 0.16,
+    "false_abstention_rate": 1.0,
+    "json_valid_rate": 1.0,
+    "n": 50,
+    "tool_accuracy": 0.16,
+    "tool_accuracy_ci95": [
+      0.06,
+      0.28
+    ]
+  },
+  "records": [
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000001",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000002",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000003",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000004",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:calendar",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000005",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:calendar",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000006",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000007",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:calendar",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000008",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 4,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000009",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 4,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000010",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:database",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000011",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:weather",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000012",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:database",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": true,
+      "argument_fn": 0,
+      "argument_fp": 0,
+      "argument_tp": 1,
+      "case_type": "no_tool",
+      "contract_valid": true,
+      "exact_call": true,
+      "execution_success": true,
+      "false_abstention": false,
+      "id": "seed-000013",
+      "is_no_tool": true,
+      "json_valid": true,
+      "tags": [
+        "domain:none",
+        "abstention"
+      ],
+      "tool_correct": true
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000014",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:calendar",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000015",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:database",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000016",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:calendar",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": true,
+      "argument_fn": 0,
+      "argument_fp": 0,
+      "argument_tp": 1,
+      "case_type": "no_tool",
+      "contract_valid": true,
+      "exact_call": true,
+      "execution_success": true,
+      "false_abstention": false,
+      "id": "seed-000017",
+      "is_no_tool": true,
+      "json_valid": true,
+      "tags": [
+        "domain:none",
+        "abstention"
+      ],
+      "tool_correct": true
+    },
+    {
+      "abstention_correct": true,
+      "argument_fn": 0,
+      "argument_fp": 0,
+      "argument_tp": 1,
+      "case_type": "no_tool",
+      "contract_valid": true,
+      "exact_call": true,
+      "execution_success": true,
+      "false_abstention": false,
+      "id": "seed-000018",
+      "is_no_tool": true,
+      "json_valid": true,
+      "tags": [
+        "domain:none",
+        "abstention"
+      ],
+      "tool_correct": true
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "unseen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000019",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:unseen",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000020",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:calendar",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "unseen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000021",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:unseen",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000022",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:calendar",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": true,
+      "argument_fn": 0,
+      "argument_fp": 0,
+      "argument_tp": 1,
+      "case_type": "no_tool",
+      "contract_valid": true,
+      "exact_call": true,
+      "execution_success": true,
+      "false_abstention": false,
+      "id": "seed-000023",
+      "is_no_tool": true,
+      "json_valid": true,
+      "tags": [
+        "domain:none",
+        "abstention"
+      ],
+      "tool_correct": true
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "unseen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000024",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:unseen",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000025",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:weather",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": true,
+      "argument_fn": 0,
+      "argument_fp": 0,
+      "argument_tp": 1,
+      "case_type": "no_tool",
+      "contract_valid": true,
+      "exact_call": true,
+      "execution_success": true,
+      "false_abstention": false,
+      "id": "seed-000026",
+      "is_no_tool": true,
+      "json_valid": true,
+      "tags": [
+        "domain:none",
+        "abstention"
+      ],
+      "tool_correct": true
+    },
+    {
+      "abstention_correct": true,
+      "argument_fn": 0,
+      "argument_fp": 0,
+      "argument_tp": 1,
+      "case_type": "no_tool",
+      "contract_valid": true,
+      "exact_call": true,
+      "execution_success": true,
+      "false_abstention": false,
+      "id": "seed-000027",
+      "is_no_tool": true,
+      "json_valid": true,
+      "tags": [
+        "domain:none",
+        "abstention"
+      ],
+      "tool_correct": true
+    },
+    {
+      "abstention_correct": true,
+      "argument_fn": 0,
+      "argument_fp": 0,
+      "argument_tp": 1,
+      "case_type": "no_tool",
+      "contract_valid": true,
+      "exact_call": true,
+      "execution_success": true,
+      "false_abstention": false,
+      "id": "seed-000028",
+      "is_no_tool": true,
+      "json_valid": true,
+      "tags": [
+        "domain:none",
+        "abstention"
+      ],
+      "tool_correct": true
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000029",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000030",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:database",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000031",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:database",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000032",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:weather",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": true,
+      "argument_fn": 0,
+      "argument_fp": 0,
+      "argument_tp": 1,
+      "case_type": "no_tool",
+      "contract_valid": true,
+      "exact_call": true,
+      "execution_success": true,
+      "false_abstention": false,
+      "id": "seed-000033",
+      "is_no_tool": true,
+      "json_valid": true,
+      "tags": [
+        "domain:none",
+        "abstention"
+      ],
+      "tool_correct": true
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000034",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "unseen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000035",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:unseen",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000036",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:weather",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000037",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:weather",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000038",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:calendar",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000039",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:restaurant",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "unseen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000040",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:unseen",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "unseen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000041",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:unseen",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 1,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000042",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:restaurant",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 4,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000043",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:restaurant",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000044",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000045",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:repo",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "unseen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000046",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:unseen",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 2,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000047",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:weather",
+        "simple"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000048",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:weather",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000049",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:database",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    },
+    {
+      "abstention_correct": false,
+      "argument_fn": 3,
+      "argument_fp": 0,
+      "argument_tp": 0,
+      "case_type": "seen",
+      "contract_valid": true,
+      "exact_call": false,
+      "execution_success": false,
+      "false_abstention": true,
+      "id": "seed-000050",
+      "is_no_tool": false,
+      "json_valid": true,
+      "tags": [
+        "domain:database",
+        "argument-heavy"
+      ],
+      "tool_correct": false
+    }
+  ],
+  "slices": {
+    "domain:calendar": {
+      "abstention_recall": 0.0,
+      "argument_micro_f1": 0.0,
+      "composite_score": 0.0,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 0.0,
+      "exact_call_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "execution_success_rate": 0.0,
+      "false_abstention_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "n": 8,
+      "tool_accuracy": 0.0,
+      "tool_accuracy_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "domain:database": {
+      "abstention_recall": 0.0,
+      "argument_micro_f1": 0.0,
+      "composite_score": 0.0,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 0.0,
+      "exact_call_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "execution_success_rate": 0.0,
+      "false_abstention_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "n": 7,
+      "tool_accuracy": 0.0,
+      "tool_accuracy_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "domain:none": {
+      "abstention_recall": 1.0,
+      "argument_micro_f1": 1.0,
+      "composite_score": 0.9999999999999999,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 1.0,
+      "exact_call_match_ci95": [
+        1.0,
+        1.0
+      ],
+      "execution_success_rate": 1.0,
+      "false_abstention_rate": 0.0,
+      "json_valid_rate": 1.0,
+      "n": 8,
+      "tool_accuracy": 1.0,
+      "tool_accuracy_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "domain:repo": {
+      "abstention_recall": 0.0,
+      "argument_micro_f1": 0.0,
+      "composite_score": 0.0,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 0.0,
+      "exact_call_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "execution_success_rate": 0.0,
+      "false_abstention_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "n": 10,
+      "tool_accuracy": 0.0,
+      "tool_accuracy_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "domain:restaurant": {
+      "abstention_recall": 0.0,
+      "argument_micro_f1": 0.0,
+      "composite_score": 0.0,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 0.0,
+      "exact_call_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "execution_success_rate": 0.0,
+      "false_abstention_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "n": 3,
+      "tool_accuracy": 0.0,
+      "tool_accuracy_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "domain:unseen": {
+      "abstention_recall": 0.0,
+      "argument_micro_f1": 0.0,
+      "composite_score": 0.0,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 0.0,
+      "exact_call_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "execution_success_rate": 0.0,
+      "false_abstention_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "n": 7,
+      "tool_accuracy": 0.0,
+      "tool_accuracy_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "domain:weather": {
+      "abstention_recall": 0.0,
+      "argument_micro_f1": 0.0,
+      "composite_score": 0.0,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 0.0,
+      "exact_call_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "execution_success_rate": 0.0,
+      "false_abstention_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "n": 7,
+      "tool_accuracy": 0.0,
+      "tool_accuracy_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "no_tool": {
+      "abstention_recall": 1.0,
+      "argument_micro_f1": 1.0,
+      "composite_score": 0.9999999999999999,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 1.0,
+      "exact_call_match_ci95": [
+        1.0,
+        1.0
+      ],
+      "execution_success_rate": 1.0,
+      "false_abstention_rate": 0.0,
+      "json_valid_rate": 1.0,
+      "n": 8,
+      "tool_accuracy": 1.0,
+      "tool_accuracy_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "seen": {
+      "abstention_recall": 0.0,
+      "argument_micro_f1": 0.0,
+      "composite_score": 0.0,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 0.0,
+      "exact_call_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "execution_success_rate": 0.0,
+      "false_abstention_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "n": 35,
+      "tool_accuracy": 0.0,
+      "tool_accuracy_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "unseen": {
+      "abstention_recall": 0.0,
+      "argument_micro_f1": 0.0,
+      "composite_score": 0.0,
+      "contract_valid_rate": 1.0,
+      "exact_call_match": 0.0,
+      "exact_call_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "execution_success_rate": 0.0,
+      "false_abstention_rate": 1.0,
+      "json_valid_rate": 1.0,
+      "n": 7,
+      "tool_accuracy": 0.0,
+      "tool_accuracy_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

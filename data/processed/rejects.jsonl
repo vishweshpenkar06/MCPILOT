@@ -1,0 +1,216 @@
+{"id": "train-000373", "reason": "exact duplicate query"}
+{"id": "train-000624", "reason": "exact duplicate query"}
+{"id": "train-000663", "reason": "exact duplicate query"}
+{"id": "train-000688", "reason": "exact duplicate query"}
+{"id": "train-000847", "reason": "exact duplicate query"}
+{"id": "train-000924", "reason": "exact duplicate query"}
+{"id": "train-000931", "reason": "exact duplicate query"}
+{"id": "train-001048", "reason": "exact duplicate query"}
+{"id": "train-001078", "reason": "exact duplicate query"}
+{"id": "train-001085", "reason": "exact duplicate query"}
+{"id": "train-001119", "reason": "exact duplicate query"}
+{"id": "train-001338", "reason": "exact duplicate query"}
+{"id": "train-001339", "reason": "exact duplicate query"}
+{"id": "train-001356", "reason": "exact duplicate query"}
+{"id": "train-001426", "reason": "exact duplicate query"}
+{"id": "train-001428", "reason": "exact duplicate query"}
+{"id": "train-001575", "reason": "exact duplicate query"}
+{"id": "train-001587", "reason": "exact duplicate query"}
+{"id": "train-001620", "reason": "exact duplicate query"}
+{"id": "train-001627", "reason": "exact duplicate query"}
+{"id": "train-001647", "reason": "exact duplicate query"}
+{"id": "train-001711", "reason": "exact duplicate query"}
+{"id": "train-001852", "reason": "exact duplicate query"}
+{"id": "train-001871", "reason": "exact duplicate query"}
+{"id": "train-001922", "reason": "exact duplicate query"}
+{"id": "train-002065", "reason": "exact duplicate query"}
+{"id": "train-002095", "reason": "exact duplicate query"}
+{"id": "train-002116", "reason": "exact duplicate query"}
+{"id": "train-002184", "reason": "exact duplicate query"}
+{"id": "train-002207", "reason": "exact duplicate query"}
+{"id": "train-002237", "reason": "exact duplicate query"}
+{"id": "train-002243", "reason": "exact duplicate query"}
+{"id": "train-002266", "reason": "exact duplicate query"}
+{"id": "train-002280", "reason": "exact duplicate query"}
+{"id": "train-002281", "reason": "exact duplicate query"}
+{"id": "train-002293", "reason": "exact duplicate query"}
+{"id": "train-002297", "reason": "exact duplicate query"}
+{"id": "train-002312", "reason": "exact duplicate query"}
+{"id": "train-002318", "reason": "exact duplicate query"}
+{"id": "train-002319", "reason": "exact duplicate query"}
+{"id": "train-002330", "reason": "exact duplicate query"}
+{"id": "train-002337", "reason": "exact duplicate query"}
+{"id": "train-002357", "reason": "exact duplicate query"}
+{"id": "train-002375", "reason": "exact duplicate query"}
+{"id": "train-002381", "reason": "exact duplicate query"}
+{"id": "train-002386", "reason": "exact duplicate query"}
+{"id": "train-002400", "reason": "exact duplicate query"}
+{"id": "train-002407", "reason": "exact duplicate query"}
+{"id": "train-002410", "reason": "exact duplicate query"}
+{"id": "train-002420", "reason": "exact duplicate query"}
+{"id": "train-002424", "reason": "exact duplicate query"}
+{"id": "train-002441", "reason": "exact duplicate query"}
+{"id": "train-002451", "reason": "exact duplicate query"}
+{"id": "train-002454", "reason": "exact duplicate query"}
+{"id": "train-002459", "reason": "exact duplicate query"}
+{"id": "train-002464", "reason": "exact duplicate query"}
+{"id": "train-002481", "reason": "exact duplicate query"}
+{"id": "train-002489", "reason": "exact duplicate query"}
+{"id": "train-002493", "reason": "exact duplicate query"}
+{"id": "val-000001", "reason": "13-gram overlap with train"}
+{"id": "val-000011", "reason": "13-gram overlap with train"}
+{"id": "val-000017", "reason": "13-gram overlap with train"}
+{"id": "val-000022", "reason": "13-gram overlap with train"}
+{"id": "val-000032", "reason": "13-gram overlap with train"}
+{"id": "val-000035", "reason": "13-gram overlap with train"}
+{"id": "val-000046", "reason": "exact duplicate query"}
+{"id": "val-000055", "reason": "exact duplicate query"}
+{"id": "val-000061", "reason": "13-gram overlap with train"}
+{"id": "val-000082", "reason": "exact duplicate query"}
+{"id": "val-000086", "reason": "13-gram overlap with train"}
+{"id": "val-000100", "reason": "13-gram overlap with train"}
+{"id": "val-000110", "reason": "13-gram overlap with train"}
+{"id": "val-000118", "reason": "exact duplicate query"}
+{"id": "val-000123", "reason": "13-gram overlap with train"}
+{"id": "val-000132", "reason": "13-gram overlap with train"}
+{"id": "val-000149", "reason": "13-gram overlap with train"}
+{"id": "val-000155", "reason": "13-gram overlap with train"}
+{"id": "val-000173", "reason": "13-gram overlap with train"}
+{"id": "val-000182", "reason": "13-gram overlap with train"}
+{"id": "val-000186", "reason": "exact duplicate query"}
+{"id": "val-000194", "reason": "13-gram overlap with train"}
+{"id": "val-000196", "reason": "exact duplicate query"}
+{"id": "val-000198", "reason": "exact duplicate query"}
+{"id": "val-000201", "reason": "13-gram overlap with train"}
+{"id": "val-000210", "reason": "exact duplicate query"}
+{"id": "val-000231", "reason": "13-gram overlap with train"}
+{"id": "val-000235", "reason": "13-gram overlap with train"}
+{"id": "val-000237", "reason": "exact duplicate query"}
+{"id": "val-000241", "reason": "exact duplicate query"}
+{"id": "val-000255", "reason": "13-gram overlap with train"}
+{"id": "val-000256", "reason": "exact duplicate query"}
+{"id": "val-000342", "reason": "exact duplicate query"}
+{"id": "val-000348", "reason": "13-gram overlap with train"}
+{"id": "val-000350", "reason": "13-gram overlap with train"}
+{"id": "val-000370", "reason": "13-gram overlap with train"}
+{"id": "val-000371", "reason": "13-gram overlap with train"}
+{"id": "val-000377", "reason": "13-gram overlap with train"}
+{"id": "val-000380", "reason": "13-gram overlap with train"}
+{"id": "val-000407", "reason": "13-gram overlap with train"}
+{"id": "val-000412", "reason": "13-gram overlap with train"}
+{"id": "val-000416", "reason": "exact duplicate query"}
+{"id": "val-000422", "reason": "13-gram overlap with train"}
+{"id": "val-000430", "reason": "exact duplicate query"}
+{"id": "val-000436", "reason": "13-gram overlap with train"}
+{"id": "val-000441", "reason": "13-gram overlap with train"}
+{"id": "val-000454", "reason": "exact duplicate query"}
+{"id": "val-000473", "reason": "13-gram overlap with train"}
+{"id": "val-000480", "reason": "13-gram overlap with train"}
+{"id": "val-000513", "reason": "exact duplicate query"}
+{"id": "val-000516", "reason": "exact duplicate query"}
+{"id": "val-000529", "reason": "exact duplicate query"}
+{"id": "val-000537", "reason": "exact duplicate query"}
+{"id": "val-000538", "reason": "exact duplicate query"}
+{"id": "val-000549", "reason": "exact duplicate query"}
+{"id": "val-000555", "reason": "exact duplicate query"}
+{"id": "val-000562", "reason": "exact duplicate query"}
+{"id": "val-000564", "reason": "exact duplicate query"}
+{"id": "val-000566", "reason": "exact duplicate query"}
+{"id": "val-000567", "reason": "exact duplicate query"}
+{"id": "val-000568", "reason": "exact duplicate query"}
+{"id": "val-000578", "reason": "exact duplicate query"}
+{"id": "val-000582", "reason": "exact duplicate query"}
+{"id": "val-000586", "reason": "exact duplicate query"}
+{"id": "val-000590", "reason": "exact duplicate query"}
+{"id": "val-000593", "reason": "exact duplicate query"}
+{"id": "val-000601", "reason": "exact duplicate query"}
+{"id": "val-000620", "reason": "exact duplicate query"}
+{"id": "val-000622", "reason": "exact duplicate query"}
+{"id": "val-000624", "reason": "exact duplicate query"}
+{"id": "test-000001", "reason": "13-gram overlap with train"}
+{"id": "test-000017", "reason": "exact duplicate query"}
+{"id": "test-000019", "reason": "13-gram overlap with train"}
+{"id": "test-000022", "reason": "13-gram overlap with train"}
+{"id": "test-000043", "reason": "exact duplicate query"}
+{"id": "test-000063", "reason": "exact duplicate query"}
+{"id": "test-000064", "reason": "13-gram overlap with train"}
+{"id": "test-000071", "reason": "exact duplicate query"}
+{"id": "test-000083", "reason": "exact duplicate query"}
+{"id": "test-000093", "reason": "exact duplicate query"}
+{"id": "test-000102", "reason": "13-gram overlap with train"}
+{"id": "test-000117", "reason": "13-gram overlap with train"}
+{"id": "test-000118", "reason": "exact duplicate query"}
+{"id": "test-000124", "reason": "13-gram overlap with train"}
+{"id": "test-000127", "reason": "13-gram overlap with train"}
+{"id": "test-000175", "reason": "exact duplicate query"}
+{"id": "test-000192", "reason": "13-gram overlap with train"}
+{"id": "test-000193", "reason": "13-gram overlap with train"}
+{"id": "test-000197", "reason": "exact duplicate query"}
+{"id": "test-000202", "reason": "13-gram overlap with train"}
+{"id": "test-000208", "reason": "13-gram overlap with train"}
+{"id": "test-000230", "reason": "exact duplicate query"}
+{"id": "test-000234", "reason": "13-gram overlap with train"}
+{"id": "test-000245", "reason": "exact duplicate query"}
+{"id": "test-000248", "reason": "13-gram overlap with train"}
+{"id": "test-000250", "reason": "exact duplicate query"}
+{"id": "test-000259", "reason": "13-gram overlap with train"}
+{"id": "test-000266", "reason": "13-gram overlap with train"}
+{"id": "test-000267", "reason": "13-gram overlap with train"}
+{"id": "test-000270", "reason": "13-gram overlap with train"}
+{"id": "test-000271", "reason": "13-gram overlap with train"}
+{"id": "test-000299", "reason": "13-gram overlap with train"}
+{"id": "test-000302", "reason": "exact duplicate query"}
+{"id": "test-000305", "reason": "13-gram overlap with train"}
+{"id": "test-000310", "reason": "13-gram overlap with train"}
+{"id": "test-000312", "reason": "exact duplicate query"}
+{"id": "test-000320", "reason": "13-gram overlap with train"}
+{"id": "test-000328", "reason": "13-gram overlap with train"}
+{"id": "test-000351", "reason": "exact duplicate query"}
+{"id": "test-000355", "reason": "13-gram overlap with train"}
+{"id": "test-000374", "reason": "13-gram overlap with train"}
+{"id": "test-000394", "reason": "13-gram overlap with train"}
+{"id": "test-000403", "reason": "exact duplicate query"}
+{"id": "test-000408", "reason": "exact duplicate query"}
+{"id": "test-000416", "reason": "13-gram overlap with train"}
+{"id": "test-000421", "reason": "13-gram overlap with train"}
+{"id": "test-000422", "reason": "13-gram overlap with train"}
+{"id": "test-000427", "reason": "13-gram overlap with train"}
+{"id": "test-000527", "reason": "exact duplicate query"}
+{"id": "test-000534", "reason": "exact duplicate query"}
+{"id": "test-000535", "reason": "exact duplicate query"}
+{"id": "test-000536", "reason": "exact duplicate query"}
+{"id": "test-000539", "reason": "exact duplicate query"}
+{"id": "test-000541", "reason": "exact duplicate query"}
+{"id": "test-000543", "reason": "exact duplicate query"}
+{"id": "test-000544", "reason": "exact duplicate query"}
+{"id": "test-000547", "reason": "exact duplicate query"}
+{"id": "test-000550", "reason": "exact duplicate query"}
+{"id": "test-000552", "reason": "exact duplicate query"}
+{"id": "test-000553", "reason": "exact duplicate query"}
+{"id": "test-000554", "reason": "exact duplicate query"}
+{"id": "test-000555", "reason": "exact duplicate query"}
+{"id": "test-000557", "reason": "exact duplicate query"}
+{"id": "test-000562", "reason": "exact duplicate query"}
+{"id": "test-000583", "reason": "exact duplicate query"}
+{"id": "test-000585", "reason": "exact duplicate query"}
+{"id": "test-000596", "reason": "exact duplicate query"}
+{"id": "test-000597", "reason": "exact duplicate query"}
+{"id": "test-000599", "reason": "exact duplicate query"}
+{"id": "test-000600", "reason": "exact duplicate query"}
+{"id": "test-000608", "reason": "exact duplicate query"}
+{"id": "test-000610", "reason": "exact duplicate query"}
+{"id": "test-000613", "reason": "exact duplicate query"}
+{"id": "test-000615", "reason": "exact duplicate query"}
+{"id": "test-000618", "reason": "exact duplicate query"}
+{"id": "test-000620", "reason": "exact duplicate query"}
+{"id": "test-000627", "reason": "exact duplicate query"}
+{"id": "test-000631", "reason": "exact duplicate query"}
+{"id": "test-000639", "reason": "exact duplicate query"}
+{"id": "test-000644", "reason": "exact duplicate query"}
+{"id": "test-000660", "reason": "exact duplicate query"}
+{"id": "test-000669", "reason": "exact duplicate query"}
+{"id": "test-000672", "reason": "exact duplicate query"}
+{"id": "test-000673", "reason": "exact duplicate query"}
+{"id": "test-000676", "reason": "exact duplicate query"}
+{"id": "test-000677", "reason": "exact duplicate query"}
+{"id": "test-000680", "reason": "exact duplicate query"}

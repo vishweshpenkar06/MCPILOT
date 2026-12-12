@@ -1,0 +1,557 @@
+{
+  "accepted_records": 3000,
+  "counts": {
+    "test/no_tool": 75,
+    "test/seen": 350,
+    "test/unseen": 75,
+    "train/no_tool": 300,
+    "train/seen": 1700,
+    "validation/no_tool": 100,
+    "validation/seen": 400
+  },
+  "duplicate_queries": [],
+  "input_records": 3807,
+  "ngram_overlaps": {
+    "test-000340": [
+      "val-000239",
+      "val-000239",
+      "val-000239"
+    ],
+    "test-000447": [
+      "test-000437",
+      "test-000437",
+      "test-000437"
+    ],
+    "test-000459": [
+      "test-000450",
+      "test-000450",
+      "test-000450"
+    ],
+    "test-000460": [
+      "test-000450",
+      "test-000450",
+      "test-000450",
+      "test-000450",
+      "test-000450",
+      "test-000450"
+    ],
+    "test-000464": [
+      "test-000459",
+      "test-000450",
+      "test-000450",
+      "test-000459",
+      "test-000450"
+    ],
+    "test-000471": [
+      "test-000470",
+      "test-000470"
+    ],
+    "test-000478": [
+      "test-000450",
+      "test-000450",
+      "test-000450"
+    ],
+    "test-000481": [
+      "test-000447",
+      "test-000437",
+      "test-000447",
+      "test-000437",
+      "test-000447",
+      "test-000437",
+      "test-000447"
+    ],
+    "test-000493": [
+      "test-000474",
+      "test-000474",
+      "test-000474"
+    ],
+    "test-000495": [
+      "test-000437",
+      "test-000437",
+      "test-000437"
+    ],
+    "train-000481": [
+      "train-000439",
+      "train-000439"
+    ],
+    "train-000570": [
+      "train-000450"
+    ],
+    "train-000611": [
+      "train-000347",
+      "train-000347",
+      "train-000347"
+    ],
+    "train-000638": [
+      "train-000531",
+      "train-000531",
+      "train-000531",
+      "train-000531",
+      "train-000531"
+    ],
+    "train-000643": [
+      "train-000439",
+      "train-000439",
+      "train-000439",
+      "train-000439",
+      "train-000439",
+      "train-000439"
+    ],
+    "train-000694": [
+      "train-000454"
+    ],
+    "train-000709": [
+      "train-000438",
+      "train-000438"
+    ],
+    "train-000778": [
+      "train-000481",
+      "train-000439",
+      "train-000481",
+      "train-000481",
+      "train-000439",
+      "train-000481"
+    ],
+    "train-000835": [
+      "train-000406",
+      "train-000406"
+    ],
+    "train-000848": [
+      "train-000331",
+      "train-000331",
+      "train-000331",
+      "train-000331"
+    ],
+    "train-000864": [
+      "train-000713",
+      "train-000713",
+      "train-000314",
+      "train-000713",
+      "train-000713",
+      "train-000713"
+    ],
+    "train-000931": [
+      "train-000306",
+      "train-000306",
+      "train-000306",
+      "train-000306",
+      "train-000306"
+    ],
+    "train-000959": [
+      "train-000352"
+    ],
+    "train-000960": [
+      "train-000713"
+    ],
+    "train-000961": [
+      "train-000956",
+      "train-000956",
+      "train-000956",
+      "train-000956"
+    ],
+    "train-001006": [
+      "train-000459"
+    ],
+    "train-001044": [
+      "train-001042",
+      "train-001042",
+      "train-001042",
+      "train-001042"
+    ],
+    "train-001045": [
+      "train-000314",
+      "train-000691",
+      "train-000314",
+      "train-000314",
+      "train-000691",
+      "train-000691"
+    ],
+    "train-001047": [
+      "train-000701",
+      "train-000701",
+      "train-000701",
+      "train-000701"
+    ],
+    "train-001055": [
+      "train-000314",
+      "train-000652",
+      "train-000652",
+      "train-000314",
+      "train-000314",
+      "train-000652",
+      "train-000652"
+    ],
+    "train-001070": [
+      "train-000960",
+      "train-000960",
+      "train-000314",
+      "train-000960",
+      "train-000960",
+      "train-000864",
+      "train-000864",
+      "train-000960",
+      "train-000864"
+    ],
+    "train-001083": [
+      "train-000475",
+      "train-000475",
+      "train-000475"
+    ],
+    "train-001084": [
+      "train-000910"
+    ],
+    "train-001105": [
+      "train-000646",
+      "train-000646"
+    ],
+    "train-001113": [
+      "train-000580",
+      "train-000580",
+      "train-000580",
+      "train-000580",
+      "train-000580",
+      "train-000580",
+      "train-000580",
+      "train-000580",
+      "train-000580"
+    ],
+    "train-001135": [
+      "train-001094",
+      "train-001094"
+    ],
+    "train-001163": [
+      "train-000646",
+      "train-000646",
+      "train-001105",
+      "train-001105"
+    ],
+    "train-001182": [
+      "train-000439",
+      "train-000778",
+      "train-000439",
+      "train-000778",
+      "train-000643"
+    ],
+    "train-001206": [
+      "train-000725",
+      "train-000725",
+      "train-000725",
+      "train-000725"
+    ],
+    "train-001245": [
+      "train-000668",
+      "train-000668"
+    ],
+    "train-001262": [
+      "train-001059",
+      "train-000713",
+      "train-000713",
+      "train-001059",
+      "train-001059",
+      "train-001059"
+    ],
+    "train-001270": [
+      "train-000910",
+      "train-000910",
+      "train-000910",
+      "train-000910",
+      "train-000910",
+      "train-000910",
+      "train-000910",
+      "train-000910",
+      "train-000910"
+    ],
+    "train-001275": [
+      "train-000960",
+      "train-000960",
+      "train-000960",
+      "train-000960",
+      "train-000960",
+      "train-001059"
+    ],
+    "train-001277": [
+      "train-000454"
+    ],
+    "train-001287": [
+      "train-001245",
+      "train-000450",
+      "train-000450"
+    ],
+    "train-001297": [
+      "train-000439",
+      "train-000439"
+    ],
+    "train-001311": [
+      "train-000646",
+      "train-000646",
+      "train-000646",
+      "train-000646"
+    ],
+    "train-001352": [
+      "train-001094",
+      "train-001094"
+    ],
+    "train-001376": [
+      "train-001250",
+      "train-001250"
+    ],
+    "train-001382": [
+      "train-000439",
+      "train-000439",
+      "train-000643"
+    ],
+    "train-001447": [
+      "train-001084",
+      "train-001084",
+      "train-001084",
+      "train-001084"
+    ],
+    "train-001545": [
+      "train-000572",
+      "train-000572",
+      "train-000572"
+    ],
+    "train-001554": [
+      "train-000304"
+    ],
+    "train-001570": [
+      "train-000481",
+      "train-000481",
+      "train-000481",
+      "train-000481",
+      "train-001256",
+      "train-000758",
+      "train-001256"
+    ],
+    "train-001604": [
+      "train-000570",
+      "train-000570",
+      "train-001245"
+    ],
+    "train-001628": [
+      "train-001270"
+    ],
+    "train-001639": [
+      "train-000780",
+      "train-000780",
+      "train-000780",
+      "train-000848",
+      "train-000780",
+      "train-000780",
+      "train-000780"
+    ],
+    "train-001653": [
+      "train-001138",
+      "train-000611",
+      "train-000611",
+      "train-001138"
+    ],
+    "train-001667": [
+      "train-000713",
+      "train-000713",
+      "train-000713",
+      "train-000713",
+      "train-000713",
+      "train-001059"
+    ],
+    "train-001706": [
+      "train-000347",
+      "train-000347",
+      "train-000347"
+    ],
+    "train-001718": [
+      "train-000583",
+      "train-000583",
+      "train-000583"
+    ],
+    "train-001735": [
+      "train-000701",
+      "train-000701",
+      "train-000701",
+      "train-000701",
+      "train-000701"
+    ],
+    "train-001757": [
+      "train-000439",
+      "train-000439",
+      "train-000439",
+      "train-000439",
+      "train-000439"
+    ],
+    "train-001768": [
+      "train-000439",
+      "train-000481",
+      "train-000439",
+      "train-000481",
+      "train-000481",
+      "train-000481"
+    ],
+    "train-001785": [
+      "train-001135",
+      "train-001135",
+      "train-001094",
+      "train-001094",
+      "train-001604"
+    ],
+    "train-001818": [
+      "train-000725",
+      "train-000725",
+      "train-000725"
+    ],
+    "train-001823": [
+      "train-000481",
+      "train-000481",
+      "train-000481",
+      "train-000481",
+      "train-001297",
+      "train-001297"
+    ],
+    "train-001826": [
+      "train-000718"
+    ],
+    "train-001830": [
+      "train-000439",
+      "train-000778",
+      "train-000439",
+      "train-000778",
+      "train-000778",
+      "train-000778"
+    ],
+    "train-001865": [
+      "train-001245",
+      "train-000570",
+      "train-000570"
+    ],
+    "train-001871": [
+      "train-000691",
+      "train-000691",
+      "train-000691",
+      "train-000691"
+    ],
+    "train-001883": [
+      "train-001250",
+      "train-001250",
+      "train-001376"
+    ],
+    "train-001889": [
+      "train-001033",
+      "train-001033"
+    ],
+    "train-001890": [
+      "train-001059",
+      "train-001059",
+      "train-001059",
+      "train-000713",
+      "train-000960",
+      "train-001059",
+      "train-001059",
+      "train-001059",
+      "train-001059"
+    ],
+    "train-001893": [
+      "train-000646",
+      "train-000646",
+      "train-001105",
+      "train-001105",
+      "train-000481"
+    ],
+    "train-001903": [
+      "train-000725",
+      "train-000725",
+      "train-000725"
+    ],
+    "train-001909": [
+      "train-001002",
+      "train-001002",
+      "train-001002"
+    ],
+    "train-001912": [
+      "train-000646",
+      "train-000646",
+      "train-000646",
+      "train-000646",
+      "train-000646",
+      "train-001105",
+      "train-000646"
+    ],
+    "train-001955": [
+      "train-001831",
+      "train-001831"
+    ],
+    "train-001959": [
+      "train-001860",
+      "train-001860",
+      "train-001860"
+    ],
+    "train-001965": [
+      "train-000611",
+      "train-000347",
+      "train-000347",
+      "train-000347",
+      "train-000611"
+    ],
+    "train-001984": [
+      "train-001183",
+      "train-001183",
+      "train-001183",
+      "train-001183",
+      "train-001183"
+    ]
+  },
+  "rejected_records": 216,
+  "rejection_reasons": {
+    "13-gram overlap with train": 65,
+    "exact duplicate query": 151
+  },
+  "testset_sha256": "40747aac7f3bde20e29bebdfea463e8f0a2d337e752d005c63a7e15c9286afc4",
+  "train_tool_balance": {
+    "add_comment": 37,
+    "aggregate_metric": 40,
+    "air_quality": 26,
+    "archive_file": 35,
+    "cancel_event": 38,
+    "cancel_reservation": 33,
+    "close_issue": 39,
+    "close_shift": 36,
+    "compare_periods": 36,
+    "convert_currency": 34,
+    "create_event": 35,
+    "create_invoice": 30,
+    "create_issue": 36,
+    "create_reservation": 38,
+    "current_weather": 36,
+    "delete_file": 37,
+    "describe_table": 34,
+    "draft_email": 36,
+    "export_csv": 38,
+    "filter_metric": 38,
+    "find_free_slot": 39,
+    "forecast_weather": 36,
+    "geocode": 30,
+    "get_contact": 36,
+    "get_issue": 33,
+    "get_pull_request": 39,
+    "list_events": 32,
+    "list_files": 31,
+    "list_issues": 35,
+    "list_pull_requests": 33,
+    "list_tables": 32,
+    "mark_item_unavailable": 38,
+    "open_pull_request": 38,
+    "payment_status": 39,
+    "read_file": 38,
+    "refund": 39,
+    "route": 36,
+    "run_query": 34,
+    "search_contacts": 32,
+    "search_docs": 38,
+    "search_places": 34,
+    "send_email": 35,
+    "split_bill": 37,
+    "table_status": 37,
+    "take_order": 33,
+    "travel_time": 40,
+    "update_menu": 31,
+    "upload_file": 33
+  }
+}
