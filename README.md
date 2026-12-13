@@ -30,6 +30,7 @@ Local latencies are per-record prediction-file latencies on the RTX 3050 at conc
 
 - Model: https://huggingface.co/VIshwesh2006/mcpilot-qwen2.5-1.5b-qlora (adapter, merged FP16, GGUF Q4_K_M/Q5_K_M)
 - Dataset: https://huggingface.co/datasets/VIshwesh2006/mcpilot-dataset
+- **Continuing this project?** Read [AI_AGENT_HANDOFF.md](AI_AGENT_HANDOFF.md) first — complete build record, decisions, results, commands, and next steps for the next agent.
 
 ## Quick checks
 
