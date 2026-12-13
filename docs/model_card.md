@@ -44,7 +44,7 @@ Latency (prediction-file, concurrency 1, RTX 3050): Q5 test p95 0.631s, Q4 test 
 
 ## Limitations of these results
 
-The dataset is deterministic template-generated synthetic data, so near-perfect SFT scores measure fit to this synthetic distribution, not real-world MCP traffic. Record-by-record sign-off is complete with 9 documented questionable event records (see `docs/review.md`).
+The dataset is deterministic template-generated synthetic data, so near-perfect SFT scores measure fit to this synthetic distribution, not real-world MCP traffic. Record-by-record sign-off is complete (agent-performed pass in the build session, not an independent human review) with 9 documented questionable event records (see `docs/review.md`).
 
 ## Serving
 

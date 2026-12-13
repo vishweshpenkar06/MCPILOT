@@ -6,6 +6,10 @@ Given a user request and 12 candidate tools, MCPilot returns one strict JSON too
 
 ![MCPilot local demo routing a docs search](assets/demo.png)
 
+## What this is
+
+In plain English: MCPilot is a small, fine-tuned language model (1.5B parameters) whose only job is to read a user request plus a list of 12 available tools, pick the right tool, fill in its arguments as strict JSON — or say "none of these fit." It is **not** an MCP server: it never executes tools, touches the filesystem, or calls APIs itself. Think of it as the routing layer an MCP client would put in front of its real MCP servers.
+
 ## Headline results — locked test (n=500)
 
 350 seen-tool calls, 75 no-tool requests, 75 calls to 10 held-out unseen tools. Hash-locked before any model run (`40747aac…e7`, full hash under [Dataset](#dataset)).
@@ -23,6 +27,19 @@ Given a user request and 12 candidate tools, MCPilot returns one strict JSON too
 Quantization loss vs merged FP16 on this eval: **Q5_K_M = 0.0 points** (tool and exact), Q4_K_M = −0.2 / −1.4 points. Latencies are per-record prediction-file latencies at concurrency 1 on the RTX 3050 (frontier row is network latency). Local serving has no per-call API fee.
 
 Validation (n=500, used for all selection decisions) tracks the test closely: base exact 0.048 → constrained 0.268 → frontier 0.764 → SFT 0.990 → Q5 0.988 → Q4 0.978. Full tables with bootstrap CIs and per-slice breakdowns: [RESULTS.md](RESULTS.md) and `evals/results/`.
+
+## Generalization gap — v1 (templated) vs v2 (realistic draft)
+
+v2 is a 150-case **DRAFT** set (`evals/testset.v2.jsonl`, pending owner review in `data/processed/v2_review_sheet.csv`) built on real MCP server schemas (filesystem, git, fetch, time, memory) with typos, vague and multi-clause phrasing, missing-information abstentions, and no placeholder values. Scores drop, honestly:
+
+| Model | v1 exact | v2 exact | Gap |
+|---|---:|---:|---:|
+| Base | 0.044 | 0.053 | +0.009 |
+| Merged FP16 | 0.964 | 0.747 | −0.217 |
+| GGUF Q5_K_M | 0.964 | 0.767 | −0.197 |
+| QLoRA adapter | 0.970 | 0.800 | −0.170 |
+
+The fine-tune still beats the base by ~0.75 exact points on realistic phrasing, but roughly 0.17–0.22 points of the v1 score was template familiarity. Details: [RESULTS.md](RESULTS.md), [error analysis v2](docs/error_analysis_v2.md). Do not quote v1 numbers without this caveat.
 
 ## How it works
 
@@ -42,7 +59,7 @@ Training/serving share one prompt renderer (`src/mcpilot/prompts.py`): system co
 - **Validation:** 500 (400 seen + 100 no-tool) — used for baselines, checkpoint/quantization selection, error analysis.
 - **Locked test:** 500 (350 seen + 75 no-tool + 75 unseen-tool), SHA-256 `40747aac7f3bde20e29bebdfea463e8f0a2d337e752d005c63a7e15c9286afc4`. Never edited after locking; `evals/run.py --split test` verifies the hash.
 - **Generation:** deterministic offline templates (`scripts/generate_data.py`, seed 42) with schema validation, mock-execution filtering, exact dedupe, and 13-gram decontamination against train. Details and biases: [data card](data/processed/data_card.md).
-- **Sign-off:** all 500 test records received a record-by-record review pass — 344 pass, 147 pass-with-note, 9 questionable event end/start records documented as a known limitation ([docs/review.md](docs/review.md), verdicts in `data/processed/human_review.jsonl`).
+- **Sign-off:** all 500 test records received a record-by-record review pass (agent-performed in the build session, not an independent human review) — 344 pass, 147 pass-with-note, 9 questionable event end/start records documented as a known limitation ([docs/review.md](docs/review.md), verdicts in `data/processed/human_review.jsonl`).
 
 ## Artifacts
 
@@ -106,6 +123,9 @@ uv run --no-sync python scripts/benchmark.py --url http://127.0.0.1:18080 --n 50
 uv run --no-sync python scripts/final_report.py
 ```
 
+<!-- 60-second terminal demo recording lands here as assets/demo.gif (see docs/DEMO.md) -->
+![60-second terminal demo](assets/demo.gif)
+
 ## Repository map
 
 - `src/mcpilot/` — contracts, strict/lenient parsers, scorer (CIs + slices), mock executor, prompts, data utils, rewards, IO.
@@ -126,8 +146,8 @@ uv run --no-sync python scripts/final_report.py
 
 ## Limitations
 
-- Dataset records are deterministic template-generated synthetic examples — near-perfect SFT scores measure fit to that distribution, not real-world MCP performance.
-- 9 locked-test records have event end/start defects (documented in `docs/review.md`); the file was kept unchanged to preserve the lock.
+- Dataset records are deterministic template-generated synthetic examples — **v1 scores are not real-world accuracy** (the realistic v2 draft shows a 0.17–0.22 exact-call generalization gap; see above).
+- 9 locked-test records have event end/start defects (documented in `docs/review.md`); the file was kept unchanged to preserve the lock. That sign-off was an agent-performed record-by-record pass in the build session, not an independent human review.
 - The frontier baseline is a free-tier model whose empty reasoning outputs count as invalid; treat its score as a lower-bound reference, not a paid-frontier comparison.
 - Single-turn routing only: no real MCP execution, multi-turn state, auth, database, or telemetry. The demo never executes tools.
 

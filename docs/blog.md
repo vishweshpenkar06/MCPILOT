@@ -25,3 +25,24 @@ Locked test (n=500), RTX 3050 unless noted:
 Error analysis on validation found only five exact-call failures for the SFT model, all right-tool/wrong-optional-argument cases (mostly unmentioned event end times), so no second training iteration was justified.
 
 The honest caveat: this is templated synthetic data. The generation pipeline, dedupe, decontamination, and hash lock are the reusable engineering; the near-perfect scores are not evidence of real-world MCP performance.
+
+## What a realistic draft set showed (v2, preliminary)
+
+I then built a 150-case draft set on **real MCP server schemas** (filesystem, git, fetch, time, memory from the official MCP servers repo) with typos, vague and multi-clause phrasing, missing-information abstentions, and coherent event windows. It is still agent-authored and explicitly marked DRAFT pending my own hand review of every record — but the direction is clear:
+
+| Model | v1 exact | v2 exact |
+|---|---:|---:|
+| Base | 0.044 | 0.053 |
+| QLoRA adapter | 0.970 | 0.800 |
+| Merged FP16 | 0.964 | 0.747 |
+| GGUF Q5_K_M | 0.964 | 0.767 |
+
+Roughly 0.17–0.22 exact-call points of the v1 score was template familiarity. The fine-tune still beats the base by ~0.75 points on messy phrasing, which is the part I'd defend in an interview; the gap is the part I'd not hide. Failure details: `docs/error_analysis_v2.md`.
+
+## What I'd do next
+
+1. Hand-review the v2 sheet, fix gold errors, and only then freeze v2 as the benchmark that counts.
+2. Generate training data the hard way — human-written or API-generated queries with verified arguments, coherent dates, no placeholders — and retrain, measuring against v2.
+3. Add calibration: abstain or fall back to a frontier model when confidence is low, instead of forcing a call.
+4. Only then consider bigger bases, GRPO, or vLLM serving — after the data stops being the bottleneck.
+
