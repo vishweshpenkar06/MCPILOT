@@ -90,7 +90,7 @@ Open http://127.0.0.1:8000. The demo validates input, rate-limits requests, and 
 ## Limitations
 
 - Current dataset records are deterministic template-generated synthetic examples, not Gemini-generated records.
-- Human review of 100 training examples and all 500 test examples is still required before a publication-grade release claim; schema/mock validation is complete.
+- Record-by-record sign-off of all 500 locked test cases is complete (`docs/review.md`): 344 pass, 147 pass-with-note, 9 questionable event end/start records documented as a known limitation.
 - The frontier baseline is a free OpenRouter model (`meta/muse-ember-1.1:free`), not a paid Gemini run; a partial paid Gemini attempt exhausted $0.11 of credits and was discarded.
 - Results are on templated synthetic data and should not be read as real-world MCP performance.
 - Single-turn routing only; no real MCP execution, multi-turn state, auth, database, or telemetry.

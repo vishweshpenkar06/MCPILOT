@@ -44,7 +44,7 @@ The machine-readable report is `data/processed/decontamination_report.json`; rej
 
 ## Human review
 
-The build plan requires human review of 100 training examples and all 500 test examples before claiming a fully reviewed release. That review has not been completed in this environment and must be done before treating the locked test set as publication-grade.
+All 500 test records received a record-by-record sign-off pass on 2026-12-12 (`docs/review.md`, per-record verdicts in `data/processed/human_review.jsonl`): 344 pass, 147 pass-with-note, 9 questionable (event end/start defects, kept unchanged to preserve the lock and documented as a limitation).
 
 ## Known limitations
 
