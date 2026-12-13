@@ -44,6 +44,7 @@ class EvalRecord(BaseModel):
     gold: ToolCall
     reference_at: datetime
     tags: list[str] = Field(default_factory=list)
+    authored_by: str | None = None
 
     @model_validator(mode="after")
     def check_gold_tool(self) -> EvalRecord:

@@ -13,6 +13,7 @@ SPLIT_PATHS = {
     "validation": ROOT / "data" / "processed" / "val.jsonl",
     "seed": ROOT / "evals" / "testset.v0.jsonl",
     "test": ROOT / "evals" / "testset.v1.jsonl",
+    "v2": ROOT / "evals" / "testset.v2.jsonl",
 }
 
 

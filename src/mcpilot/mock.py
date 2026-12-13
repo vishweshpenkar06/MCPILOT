@@ -44,6 +44,8 @@ def call_tool(
             and isinstance(value, str)
             and (lowered in DATE_FIELDS or lowered.endswith("_date") or lowered.endswith("_at"))
         ):
+            if re.fullmatch(r"\d{2}:\d{2}(:\d{2})?", value):
+                continue
             parsed = _parse_datetime(value)
             if parsed is None:
                 return {"ok": False, "error": f"invalid ISO date for {field}: {value}"}
