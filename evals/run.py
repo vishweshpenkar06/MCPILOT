@@ -80,8 +80,9 @@ def main() -> None:
         parser.error("--pred is required unless --dummy is used")
 
     dataset_path = SPLIT_PATHS[args.split]
-    if args.split == "test":
-        hash_path = ROOT / "evals" / "testset.v1.sha256"
+    hash_files = {"test": "testset.v1.sha256", "v2": "testset.v2.sha256"}
+    if args.split in hash_files:
+        hash_path = ROOT / "evals" / hash_files[args.split]
         expected = hash_path.read_text(encoding="utf-8").split()[0]
         actual = sha256_file(dataset_path)
         if actual != expected:

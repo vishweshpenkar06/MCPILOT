@@ -69,6 +69,26 @@ def main() -> None:
             f"{overall['argument_micro_f1']:.4f} | {overall['composite_score']:.4f} |"
         )
     lines.append("")
+    lines.append("## v1 locked test vs v2 realistic test")
+    lines.append("")
+    lines.append("| Model | v1 tool | v2 tool | v1 exact | v2 exact | Exact gap (v2-v1) |")
+    lines.append("|---|---:|---:|---:|---:|---:|")
+    for name in sorted(reports):
+        if not name.endswith("-test"):
+            continue
+        prefix = name[: -len("-test")]
+        v2_name = f"{prefix}-v2"
+        if v2_name not in reports:
+            continue
+        v1 = reports[name]["overall"]
+        v2 = reports[v2_name]["overall"]
+        gap = float(v2["exact_call_match"]) - float(v1["exact_call_match"])
+        lines.append(
+            f"| {prefix} | {float(v1['tool_accuracy']):.4f} | {float(v2['tool_accuracy']):.4f} | "
+            f"{float(v1['exact_call_match']):.4f} | {float(v2['exact_call_match']):.4f} | "
+            f"{gap:+.4f} |"
+        )
+    lines.append("")
     lines.append("Every value is read from saved JSON reports; no metric is entered by hand.")
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text("\n".join(lines) + "\n", encoding="utf-8")
